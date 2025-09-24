@@ -70,8 +70,10 @@ Create your Feature Branch (git checkout -b feature/AmazingFeature)
 Commit your Changes (git commit -m 'Add some AmazingFeature')
 Push to the Branch (git push origin feature/AmazingFeature)
 Open a Pull Request
+
 #📄 License
 Distributed under the MIT License. See LICENSE for more information.
+
 #🙏 Acknowledgments
 NASA for providing the invaluable open-source data from the NASA Exoplanet Archive.
 The teams behind the Kepler, K2, and TESS missions.
