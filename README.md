@@ -60,6 +60,7 @@ git clone https://github.com/your-username/ExoPlanetHuntAI.git
 
 # Navigate to the project directory
 cd ExoPlanetHuntAI
+```
 
 # (Further instructions for backend and frontend setup will be here)
 🤝 Contributing
